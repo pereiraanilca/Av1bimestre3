@@ -1,0 +1,225 @@
+/* =========================================
+   CONFIGURAÇÕES GERAIS
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #263238;
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-weight: 700;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar-custom {
+    background-color: #12372a;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 1.25rem;
+}
+
+.navbar-custom .nav-link {
+    color: #ffffff;
+    margin-left: 10px;
+    transition: 0.3s;
+}
+
+.navbar-custom .nav-link:hover {
+    color: #9be15d;
+}
+
+.navbar-custom .nav-link.active {
+    color: #9be15d;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        #12372a,
+        #1f6f43
+    );
+
+    color: white;
+    padding: 90px 0;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   CABEÇALHO DAS PÁGINAS
+========================================= */
+
+.page-header {
+    background-color: #eef7f1;
+    padding: 70px 0;
+}
+
+.page-header h1 {
+    color: #12372a;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.page-header p {
+    color: #607d6d;
+}
+
+
+/* =========================================
+   SEÇÕES
+========================================= */
+
+.section-padding {
+    padding: 70px 0;
+}
+
+.section-padding h2 {
+    color: #12372a;
+}
+
+
+/* =========================================
+   CARDS
+========================================= */
+
+.finance-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.finance-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.13);
+}
+
+.finance-card h2,
+.finance-card h3 {
+    color: #12372a;
+}
+
+.finance-card .card-text {
+    color: #607d6d;
+}
+
+.icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+
+/* =========================================
+   TABELA
+========================================= */
+
+.table {
+    background-color: white;
+}
+
+.table th {
+    font-weight: 600;
+}
+
+
+/* =========================================
+   FORMULÁRIO
+========================================= */
+
+.form-control,
+.form-select {
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #198754;
+    box-shadow: 0 0 0 0.2rem rgba(25, 135, 84, 0.15);
+}
+
+
+/* =========================================
+   BOTÕES
+========================================= */
+
+.btn {
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 500;
+}
+
+
+/* =========================================
+   RODAPÉ
+========================================= */
+
+.footer {
+    background-color: #12372a;
+    color: white;
+    padding: 35px 0;
+}
+
+.footer p {
+    margin-bottom: 5px;
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 60px 0;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .page-header {
+        padding: 50px 0;
+    }
+
+    .section-padding {
+        padding: 50px 0;
+    }
+
+}

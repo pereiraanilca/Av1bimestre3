@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contato | Finanças na Prática</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+
+        <nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
+
+            <div class="container">
+
+                <a class="navbar-brand fw-bold" href="index.html">
+                    💰 Finanças na Prática
+                </a>
+
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">
+                                Início
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="sobre.html">
+                                Sobre
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="informacoes.html">
+                                Informações
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="contato.html">
+                                Contato
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- CONTEÚDO -->
+    <main>
+
+        <section class="page-header">
+
+            <div class="container text-center">
+
+                <span class="badge bg-success">
+                    Entre em contato
+                </span>
+
+                <h1>Fale Conosco</h1>
+
+                <p>
+                    Envie sua dúvida ou sugestão sobre educação financeira.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- FORMULÁRIO -->
+        <section class="section-padding">
+
+            <div class="container">
+
+                <div class="row justify-content-center">
+
+                    <div class="col-lg-8">
+
+                        <div class="card shadow border-0">
+
+                            <div class="card-body p-4 p-md-5">
+
+                                <h2 class="mb-4">
+                                    Formulário de contato
+                                </h2>
+
+                                <form>
+
+                                    <!-- NOME -->
+                                    <div class="mb-3">
+
+                                        <label for="nome" class="form-label">
+                                            Nome completo
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            class="form-control"
+                                            id="nome"
+                                            placeholder="Digite seu nome"
+                                            required>
+
+                                    </div>
+
+                                    <!-- EMAIL -->
+                                    <div class="mb-3">
+
+                                        <label for="email" class="form-label">
+                                            E-mail
+                                        </label>
+
+                                        <input
+                                            type="email"
+                                            class="form-control"
+                                            id="email"
+                                            placeholder="exemplo@email.com"
+                                            required>
+
+                                    </div>
+
+                                    <!-- OBJETIVO -->
+                                    <div class="mb-3">
+
+                                        <label for="objetivo" class="form-label">
+                                            Qual é o seu principal objetivo?
+                                        </label>
+
+                                        <select
+                                            class="form-select"
+                                            id="objetivo"
+                                            required>
+
+                                            <option value="">
+                                                Selecione uma opção
+                                            </option>
+
+                                            <option>
+                                                Organizar meus gastos
+                                            </option>
+
+                                            <option>
+                                                Economizar dinheiro
+                                            </option>
+
+                                            <option>
+                                                Criar uma reserva
+                                            </option>
+
+                                            <option>
+                                                Aprender sobre investimentos
+                                            </option>
+
+                                            <option>
+                                                Outro
+                                            </option>
+
+                                        </select>
+
+                                    </div>
+
+                                    <!-- ASSUNTO -->
+                                    <div class="mb-3">
+
+                                        <label for="assunto" class="form-label">
+                                            Assunto
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            class="form-control"
+                                            id="assunto"
+                                            placeholder="Digite o assunto"
+                                            required>
+
+                                    </div>
+
+                                    <!-- MENSAGEM -->
+                                    <div class="mb-3">
+
+                                        <label for="mensagem" class="form-label">
+                                            Mensagem
+                                        </label>
+
+                                        <textarea
+                                            class="form-control"
+                                            id="mensagem"
+                                            rows="5"
+                                            placeholder="Digite sua mensagem"
+                                            required></textarea>
+
+                                    </div>
+
+                                    <!-- CHECKBOX -->
+                                    <div class="form-check mb-4">
+
+                                        <input
+                                            class="form-check-input"
+                                            type="checkbox"
+                                            id="aceite"
+                                            required>
+
+                                        <label
+                                            class="form-check-label"
+                                            for="aceite">
+
+                                            Confirmo que as informações
+                                            preenchidas estão corretas.
+
+                                        </label>
+
+                                    </div>
+
+                                    <!-- BOTÕES -->
+                                    <button
+                                        type="submit"
+                                        class="btn btn-success">
+
+                                        Enviar mensagem
+                                    </button>
+
+                                    <button
+                                        type="reset"
+                                        class="btn btn-outline-secondary ms-2">
+
+                                        Limpar
+                                    </button>
+
+                                </form>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ALERTA -->
+        <section class="container pb-5">
+
+            <div class="alert alert-info">
+
+                <strong>Importante:</strong>
+                Este site possui finalidade educativa e acadêmica.
+                As informações apresentadas não representam recomendação
+                financeira personalizada.
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container text-center">
+
+            <p>
+                © 2026 Finanças na Prática
+            </p>
+
+            <p>
+                Projeto acadêmico - Introdução ao Desenvolvimento Web
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>
